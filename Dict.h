@@ -22,4 +22,4 @@ class Dict {
         virtual int entries() = 0;
 };
 
-#endif
+#endif 
