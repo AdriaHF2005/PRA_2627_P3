@@ -51,7 +51,7 @@ int main() {
         std::cout << "Oooops! dict.remove('Ten') did not throw std::runtime_error... :(" << std::endl;
     } catch (std::runtime_error &e) {
         std::cout << "dict.remove('Ten') => throwed std::runtime_error: " << e.what() << std::endl; 
-    }
+    } 
 
     return 0;
 }
