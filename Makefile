@@ -10,4 +10,4 @@ bin/testHashTable: testHashTable.cpp HashTable.h Dict.h TableEntry.h
 
 # Elimina los ficheros generados
 clean:
-	rm -rf *.o *.gch *.pch bin
+	rm -rf *.o *.gch *.pch bin 
