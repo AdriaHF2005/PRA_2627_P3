@@ -15,4 +15,4 @@ bin/testBSTreeDict: testBSTreeDict.cpp Dict.h BSTreeDict.h BSNode.h TableEntry.h
 	g++ -o bin/testBSTreeDict testBSTreeDict.cpp
 
 clean:
-	rm -rf *.o *.gch *.pch bin
+	rm -rf *.o *.gch *.pch bin 
