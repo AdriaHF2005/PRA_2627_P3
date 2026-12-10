@@ -50,4 +50,4 @@ int main() {
 		std::cout << "dict.remove('c') => OK! throwed std::runtime_error: " << e.what() << std::endl;										
 	}
 	return 0;
-} 
+}
